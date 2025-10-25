@@ -22,7 +22,7 @@ def load_data(uploaded_file):
 st.title("🍿 Netflix Data: Cleaning, Analysis & Visualization")
 st.markdown("Explore Netflix content trends interactively — Movies, TV Shows, Genres, Directors, and more.")
 
-datapath = "netflix1.csv"
+datapath = "netflix/netflix1.csv"
 try:
     df = load_data(datapath)
     st.success("Data loaded successfully!")
